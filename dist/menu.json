@@ -1,0 +1,2007 @@
+{
+  "moneda": "USD",
+  "preciosIncluyenIVA": false,
+  "items": [
+    {
+      "id": 1,
+      "nombre": "Pollo Asado",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 2500,
+      "referencia": {
+        "consulta": "Pollo Asado Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Pollo%20Asado%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/001-pollo-asado.webp",
+            "ancho": 1000,
+            "alto": 1000,
+            "fuente": "https://www.novachef.es/recetas/pollo",
+            "imagenOriginal": "https://www.novachef.es/images/recetas/pollo/recetas-pollo.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "nombre": "Chicharrones de Pescado",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1200,
+      "referencia": {
+        "consulta": "Chicharrones de Pescado Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Chicharrones%20de%20Pescado%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/002-chicharrones-de-pescado.webp",
+            "ancho": 1000,
+            "alto": 563,
+            "fuente": "https://www.ceciliatupac.com/post/chicharron-de-pescado-2",
+            "imagenOriginal": "https://static.wixstatic.com/media/9755d8_e50ae6ac473a4a338ccdca434e07360f~mv2.png/v1/fill/w_1000%2Ch_563%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/9755d8_e50ae6ac473a4a338ccdca434e07360f~mv2.png",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "nombre": "Pescado Frito",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1600,
+      "referencia": {
+        "consulta": "Pescado Frito Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Pescado%20Frito%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/003-pescado-frito.webp",
+            "ancho": 1800,
+            "alto": 1013,
+            "fuente": "https://www.tjmexicanfood.com/product/mojarra-frita/31",
+            "imagenOriginal": "https://131329003.cdn6.editmysite.com/uploads/1/3/1/3/131329003/HAXB3AGSWHTTFXMOGY5XHRB5.jpeg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "nombre": "Filet de Pescado",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1600,
+      "referencia": {
+        "consulta": "Filet de Pescado Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Filet%20de%20Pescado%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/004-filet-de-pescado.webp",
+            "ancho": 1280,
+            "alto": 720,
+            "fuente": "https://www.eltrecetv.com.ar/cucinare/2019/11/13/la-mejor-manera-de-cocinar-pescado-y-evitar-que-se-pegue/",
+            "imagenOriginal": "https://cloudfront-us-east-1.images.arcpublishing.com/artear/326M3U2G4BFRTCMCQMHXNV2EJU.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "nombre": "Salchipapa",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1200,
+      "referencia": {
+        "consulta": "Salchipapa Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Salchipapa%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/005-salchipapa.webp",
+            "ancho": 1200,
+            "alto": 675,
+            "fuente": "https://www.cardamomo.news/botanas/Receta-de-salchipapas-la-mejor-forma-de-hacer-esta-botana-20210109-0004.html",
+            "imagenOriginal": "https://www.cardamomo.news/img/2021/01/09/botana_con_salchichas_fxcil_y_rxpida_las_salchipapas_crop1610224808939.jpeg?__scale=w%3A1200%2Ch%3A675%2Ct%3A2",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "nombre": "3 Hamburguesas de pollo",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 2000,
+      "referencia": {
+        "consulta": "3 Hamburguesas de pollo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=3%20Hamburguesas%20de%20pollo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/006-3-hamburguesas-de-pollo.webp",
+            "ancho": 1024,
+            "alto": 1536,
+            "fuente": "https://www.drunkersden.com/",
+            "imagenOriginal": "https://www.drunkersden.com/images/BabyBurger.png",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "nombre": "Combo Burguer 4 Hamb.",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 2200,
+      "referencia": {
+        "consulta": "Combo Burguer 4 Hamb. Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Combo%20Burguer%204%20Hamb.%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/007-combo-burguer-4-hamb.webp",
+            "ancho": 1800,
+            "alto": 1800,
+            "fuente": "https://www.bigboy.com.pe/pedir/categoria/52u8Enjccsodh3MD8/p/oSfFbKcc5nbGpJbBE/combo-para-4",
+            "imagenOriginal": "https://tofuu.getjusto.com/orioneat-local/resized2/HkoZ3sZHSgfPwe2MF-2400-x.webp",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "nombre": "Combo Crispy",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 2500,
+      "referencia": {
+        "consulta": "Llanero Grill Ciudad Ojeda Combo Crispy Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": true,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Llanero%20Grill%20Ciudad%20Ojeda%20Combo%20Crispy%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/008-combo-crispy.webp",
+            "ancho": 1600,
+            "alto": 1200,
+            "fuente": "https://www.zomato.com/mumbai/good-flippin-burgers-pali-hill-bandra-west/order",
+            "imagenOriginal": "https://b.zmtcdn.com/data/dish_photos/5b5/e47792eaa74064c1a0d6353570f145b5.jpeg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "nombre": "Sopa (De Res ó Pollo)",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "sabores": [
+        "Res",
+        "Pollo"
+      ],
+      "tamanos": [
+        {
+          "nombre": "Entera",
+          "centavos": 600
+        },
+        {
+          "nombre": "Media",
+          "centavos": 400
+        }
+      ],
+      "referencia": {
+        "consulta": "Sopa (De Res ó Pollo) Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Sopa%20(De%20Res%20%C3%B3%20Pollo)%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/009-sopa-de-res.webp",
+            "ancho": 1800,
+            "alto": 1800,
+            "fuente": "https://www.saborvenezolanokendall.com/products/hervido-de-res-pollo-o-gallina",
+            "imagenOriginal": "https://www.saborvenezolanokendall.com/cdn/shop/products/HERVIDODERES3-min_2400x.jpg?v=1612293609",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          },
+          {
+            "archivo": "imagenes/009-sopa-de-pollo.webp",
+            "ancho": 960,
+            "alto": 720,
+            "fuente": "https://www.pinterest.com/pin/384635624396879586/",
+            "imagenOriginal": "https://i.pinimg.com/originals/11/c9/08/11c908cf5dc4146bec88af8171e6f3e0.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "nombre": "Patacon Mixto",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1900,
+      "referencia": {
+        "consulta": "Patacon Mixto Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Patacon%20Mixto%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/010-patacon-mixto.webp",
+            "ancho": 1800,
+            "alto": 1800,
+            "fuente": "https://www.depana.cl/pedir/categoria/AQG3P5xDuB5szRYcJ/p/bxoATQ8FsGhFWZmGH/patacon-mixto",
+            "imagenOriginal": "https://tofuu.getjusto.com/orioneat-local/resized2/Gyc8Z5d8ZPkfstFDJ-2400-x.webp",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "nombre": "Medio pollo deshuesado",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1300,
+      "referencia": {
+        "consulta": "Medio pollo deshuesado Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Medio%20pollo%20deshuesado%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/011-medio-pollo-deshuesado.webp",
+            "ancho": 1200,
+            "alto": 675,
+            "fuente": "https://carta.menu/restaurants/benidorm/vaca-vieja-2",
+            "imagenOriginal": "https://weur-cdn.carta.menu/storage/media/company_gallery/88703363/conversions/contribution_gallery.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "nombre": "Combo Seis",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 2400,
+      "referencia": {
+        "consulta": "Llanero Grill Ciudad Ojeda Combo Seis Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": true,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Llanero%20Grill%20Ciudad%20Ojeda%20Combo%20Seis%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/012-combo-seis.webp",
+            "ancho": 1080,
+            "alto": 1080,
+            "fuente": "https://hjortshoejs.dk/konfirmation-Buffet",
+            "imagenOriginal": "https://hjortshoejs.dk/image/data/1080px_--8%20sliders.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "nombre": "Perro caliente",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 500,
+      "referencia": {
+        "consulta": "Perro caliente Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Perro%20caliente%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/013-perro-caliente.webp",
+            "ancho": 1000,
+            "alto": 1500,
+            "fuente": "https://enrilemoine.com/en/2023/07/04/venezuelan-street-style-hot-dogs-recipe-perros-calientes/",
+            "imagenOriginal": "https://enrilemoine.com/wp-content/uploads/2023/07/venezuelan-hot-dogs-by-enrilemoine-4.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "nombre": "Los Cabimeros",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 2400,
+      "referencia": {
+        "consulta": "Llanero Grill Ciudad Ojeda Los Cabimeros Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": true,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Llanero%20Grill%20Ciudad%20Ojeda%20Los%20Cabimeros%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/014-los-cabimeros.webp",
+            "ancho": 800,
+            "alto": 534,
+            "fuente": "https://comidasvenezolanas.org/receta-arepa-cabimera/",
+            "imagenOriginal": "https://comidasvenezolanas.org/assets/images/arepa-cabimera_800x534.webp",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "nombre": "Lomo de Cerdo",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1200,
+      "referencia": {
+        "consulta": "Lomo de Cerdo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Lomo%20de%20Cerdo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/015-lomo-de-cerdo.webp",
+            "ancho": 1800,
+            "alto": 1350,
+            "fuente": "https://sergimarcos.wordpress.com/2009/02/24/la-torrada-un-simbolo-de-mallorca/",
+            "imagenOriginal": "https://sergimarcos.wordpress.com/wp-content/uploads/2009/02/2009-117.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "nombre": "Hamburguesa sencilla",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 700,
+      "referencia": {
+        "consulta": "Hamburguesa sencilla Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Hamburguesa%20sencilla%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/016-hamburguesa-sencilla.webp",
+            "ancho": 960,
+            "alto": 589,
+            "fuente": "https://www.yahoo.com/lifestyle/16-healthiest-fast-food-burgers-172500778.html",
+            "imagenOriginal": "https://s.yimg.com/ny/api/res/1.2/Ud8F49fzLB04nX2nuKU7JQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTU4OTtjZj13ZWJw/https%3A/media.zenfs.com/en/parade_250/272e239a4ae1391af6cd9ef993b2b4a9",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "nombre": "Burguer Mixta",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1500,
+      "referencia": {
+        "consulta": "Burguer Mixta Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Burguer%20Mixta%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/017-burguer-mixta.webp",
+            "ancho": 1800,
+            "alto": 1440,
+            "fuente": "https://www.saborvenezolanokendall.com/products/hamburguesa-super-especial",
+            "imagenOriginal": "https://cdn.shopify.com/s/files/1/0510/7820/1519/products/HAMBURGESASUPERESPECIAL1-min_2592x.jpg?v=1612293575",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "nombre": "Hamburguesa de pollo",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 800,
+      "referencia": {
+        "consulta": "Hamburguesa de pollo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Hamburguesa%20de%20pollo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/018-hamburguesa-de-pollo.webp",
+            "ancho": 1667,
+            "alto": 1800,
+            "fuente": "https://storage.googleapis.com/dymqpedulkkake/grilled-chicken-burger.html",
+            "imagenOriginal": "https://ghk.h-cdn.co/assets/17/33/1502998809-burger-king-grilled-chicken-sandwich.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "nombre": "Combo Granjero",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 2500,
+      "referencia": {
+        "consulta": "Llanero Grill Ciudad Ojeda Combo Granjero Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": true,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Llanero%20Grill%20Ciudad%20Ojeda%20Combo%20Granjero%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/019-combo-granjero.webp",
+            "ancho": 1800,
+            "alto": 1439,
+            "fuente": "https://web.didiglobal.com/mx/food/tijuana-bcn/elotes-y-esquites-jr-vip/5764607901889728088/",
+            "imagenOriginal": "https://img0.didiglobal.com/static/soda_public/do1_cgbZD6p3NDNtpzHb3Lh4",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "nombre": "Arepa MIxta",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1900,
+      "referencia": {
+        "consulta": "Arepa MIxta Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Arepa%20MIxta%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/020-arepa-mixta.webp",
+            "ancho": 1280,
+            "alto": 854,
+            "fuente": "https://web.didiglobal.com/co/food/medellin/las-arepitas-de-tono/5764607622704268151/",
+            "imagenOriginal": "https://img0.didiglobal.com/static/soda_public/do1_Ed9e2CAdvZkV7CdUdRdG",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "nombre": "Alitas de Pollo",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 500,
+      "referencia": {
+        "consulta": "Alitas de Pollo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Alitas%20de%20Pollo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/021-alitas-de-pollo.webp",
+            "ancho": 960,
+            "alto": 1200,
+            "fuente": "https://www.artofit.org/image-gallery/crispy-chicken-wings/",
+            "imagenOriginal": "https://i.pinimg.com/originals/87/e8/5c/87e85c0e66260700a197dbd54cd4febc.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "nombre": "15 piezas de pollo",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 3800,
+      "referencia": {
+        "consulta": "15 piezas de pollo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=15%20piezas%20de%20pollo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/022-15-piezas-de-pollo.webp",
+            "ancho": 1024,
+            "alto": 1024,
+            "fuente": "https://www.lachispaalrojo.com/productos/chispa-crocante-jet-10-presas-francesa",
+            "imagenOriginal": "https://www.lachispaalrojo.com/app_data_archivos/lachispaalrojo.soomi.co/productos/producto_fb3c2dcf763fc3b3c4b9db3794ff1c04d478f9071744751883.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "nombre": "Hamburguesa Doble carne",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1000,
+      "referencia": {
+        "consulta": "Hamburguesa Doble carne Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Hamburguesa%20Doble%20carne%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/023-hamburguesa-doble-carne.webp",
+            "ancho": 1800,
+            "alto": 1200,
+            "fuente": "https://pitagrillkosher.com/about",
+            "imagenOriginal": "https://static.spotapps.co/website_images/ab_websites/459030_website_v1/about_slide_2.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "nombre": "Papas Fritas",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 500,
+      "referencia": {
+        "consulta": "Papas Fritas Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Papas%20Fritas%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/024-papas-fritas.webp",
+            "ancho": 1000,
+            "alto": 1000,
+            "fuente": "https://noticiascamino.com/papas-a-la-francesa-te-ensenamos-las-recetas-clasicas.html",
+            "imagenOriginal": "https://noticiascamino.com/wp-content/uploads/2023/06/Papas-a-la-francesa.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "nombre": "Ensalada Cesar (con pollo)",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1400,
+      "referencia": {
+        "consulta": "Ensalada Cesar (con pollo) Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Ensalada%20Cesar%20(con%20pollo)%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/025-ensalada-cesar-con-pollo.webp",
+            "ancho": 1024,
+            "alto": 1024,
+            "fuente": "https://libritoabierto.com/ensalada-cesar-con-pollo/",
+            "imagenOriginal": "https://libritoabierto.com/wp-content/uploads/2025/03/ensalada-cesar-con-pollo.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "nombre": "Ensalada Cesar (con camarones)",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1600,
+      "referencia": {
+        "consulta": "Ensalada Cesar (con camarones) Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Ensalada%20Cesar%20(con%20camarones)%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/026-ensalada-cesar-con-camarones.webp",
+            "ancho": 1536,
+            "alto": 1024,
+            "fuente": "https://elementaree.ru/blog/salat-cezar/",
+            "imagenOriginal": "https://static.tildacdn.com/tild6439-3837-4136-b639-363938636265/image-11.png",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "nombre": "Ensalada Cesar (con lomito)",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1800,
+      "referencia": {
+        "consulta": "Ensalada Cesar (con lomito) Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Ensalada%20Cesar%20(con%20lomito)%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/027-ensalada-cesar-con-lomito.webp",
+            "ancho": 1200,
+            "alto": 1200,
+            "fuente": "https://www.punchfork.com/recipe/Steak-Caesar-Salad-Delicious-Little-Bites",
+            "imagenOriginal": "https://s3.us-east-2.amazonaws.com/pfimg1/012/bf/2e/bf2e23fe2214e30e79332b6afd5ec63a_1280m.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "nombre": "Ensalada Cesar Entera (Tradicional)",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1200,
+      "referencia": {
+        "consulta": "Ensalada Cesar Entera (Tradicional) Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Ensalada%20Cesar%20Entera%20(Tradicional)%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/028-ensalada-cesar-entera-tradicional.webp",
+            "ancho": 1200,
+            "alto": 675,
+            "fuente": "https://www.lavanguardia.com/comer/recetas/20180620/45229048341/receta-ensalada-cesar-anchoas-parmesano-verdadera-original.html",
+            "imagenOriginal": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2018/06/18/5e997e650c7b6.jpeg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "nombre": "Ensalada Cesar Media (Tradicional)",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1000,
+      "referencia": {
+        "consulta": "Ensalada Cesar Media (Tradicional) Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Ensalada%20Cesar%20Media%20(Tradicional)%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/029-ensalada-cesar-media-tradicional.webp",
+            "ancho": 800,
+            "alto": 450,
+            "fuente": "https://www.doordash.com/es-US/dish/caesar-salad-near-me/?srsltid=AfmBOopkQQdLrRRbmTcPXvd4dGz9q-xdOh7Ipt84qxjS50zGaTN5C1gW",
+            "imagenOriginal": "https://img.cdn4dd.com/cdn-cgi/image/fit%3Dcontain%2Cwidth%3D800%2Cheight%3D672%2Cformat%3Dauto%2Cquality%3D50/https%3A/doordash-static.s3.amazonaws.com/media/photosV2/9f6aa651-bc6e-4180-b93e-beee0ccfd7c3-retina-large.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "nombre": "Mega Combo",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 4900,
+      "referencia": {
+        "consulta": "Llanero Grill Ciudad Ojeda Mega Combo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": true,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Llanero%20Grill%20Ciudad%20Ojeda%20Mega%20Combo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/030-mega-combo.webp",
+            "ancho": 1365,
+            "alto": 1024,
+            "fuente": "https://web.didiglobal.com/mx/food/tijuana-bcn/hamburguesas-y-hotdogs-los-brothers/5764611973841684790/",
+            "imagenOriginal": "https://img0.didiglobal.com/static/soda_public/img_96ed09704c109e8d8f2054ac07860bea.png4_3",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "nombre": "Perro Polaco",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 700,
+      "referencia": {
+        "consulta": "Perro Polaco Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Perro%20Polaco%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/031-perro-polaco.webp",
+            "ancho": 800,
+            "alto": 800,
+            "fuente": "https://hotdogopedia.com/styles/chicago-maxwell-street-polish",
+            "imagenOriginal": "https://hotdogopedia.com/images/styles/chicago-maxwell-street-polish.jpeg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "nombre": "Combo Polaco 4 perros",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1700,
+      "referencia": {
+        "consulta": "Combo Polaco 4 perros Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Combo%20Polaco%204%20perros%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/032-combo-polaco-4-perros.webp",
+            "ancho": 1080,
+            "alto": 864,
+            "fuente": "https://www.ubereats.com/cl/store/ninos-completos-y-papas-fritas/rPTBFQxhX4WcqDSRXpkZGg",
+            "imagenOriginal": "https://tb-static.uber.com/prod/image-proc/processed_images/40501531397663f0793c5d3b08dc0642/719c6bd2757b08684c0faae44d43159d.jpeg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "nombre": "Nuggets de Pollo",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 800,
+      "referencia": {
+        "consulta": "Nuggets de Pollo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Nuggets%20de%20Pollo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/033-nuggets-de-pollo.webp",
+            "ancho": 1800,
+            "alto": 1473,
+            "fuente": "https://de.finance.yahoo.com/nachrichten/mcdonald-burger-king-co-viele-keime-und-schadstoffe-chicken-nuggets-140155892.html",
+            "imagenOriginal": "https://s.yimg.com/ny/api/res/1.2/FP18HHG9iWXmF2lcEOH90g--/YXBwaWQ9aGlnaGxhbmRlcjt3PTI0MDA7aD0xOTY0/https%3A/media.zenfs.com/en/homerun/feed_manager_auto_publish_494/56200f9e7a4926bebf85acfaf20e171c",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "nombre": "Tenders de Pollo",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1000,
+      "referencia": {
+        "consulta": "Tenders de Pollo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Tenders%20de%20Pollo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/034-tenders-de-pollo.webp",
+            "ancho": 1200,
+            "alto": 1200,
+            "fuente": "https://www.slurrp.com/recipes/easy-breaded-chicken-breast-1612539124",
+            "imagenOriginal": "https://images.slurrp.com/prod/recipe_images/transcribe/lunch/Easy-Breaded-Chicken-Breast.webp",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "nombre": "Servicios de tequeños",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 500,
+      "referencia": {
+        "consulta": "Servicios de tequeños Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Servicios%20de%20teque%C3%B1os%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/035-servicios-de-tequenos.webp",
+            "ancho": 1000,
+            "alto": 633,
+            "fuente": "https://winedharma.com/en/recipe/tequenos-time-the-ultimate-guide-to-homemade-venezuelan-cheese-sticks/",
+            "imagenOriginal": "https://winedharma.com/wine-dharma/uploads/2023/05/Tequenos.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "nombre": "Tequeyoyo",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 600,
+      "alias": "Pequeyoyo",
+      "referencia": {
+        "consulta": "Llanero Grill Ciudad Ojeda Tequeyoyo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": true,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Llanero%20Grill%20Ciudad%20Ojeda%20Tequeyoyo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/036-tequeyoyo.webp",
+            "ancho": 1800,
+            "alto": 1350,
+            "fuente": "https://recetas.elperiodico.com/receta-de-tequeyoyo-78110.html",
+            "imagenOriginal": "https://cdn0.recetasgratis.net/es/posts/0/1/1/tequeyoyo_78110_orig.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "nombre": "Burguer Crispy",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1200,
+      "referencia": {
+        "consulta": "Burguer Crispy Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Burguer%20Crispy%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/037-burguer-crispy.webp",
+            "ancho": 1440,
+            "alto": 959,
+            "fuente": "https://hungerstation.com/sa-ar/restaurant/bbq/anak/anak/9884",
+            "imagenOriginal": "https://images.deliveryhero.io/image/hungerstation/menuitem/image/30023736?quality=75&width=1440",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "nombre": "Punta trasera (Importada para 4 personas)",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 20000,
+      "referencia": {
+        "consulta": "Punta trasera (Importada para 4 personas) Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Punta%20trasera%20(Importada%20para%204%20personas)%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/038-punta-trasera-importada-para-4-personas.webp",
+            "ancho": 1692,
+            "alto": 1692,
+            "fuente": "https://gridironmeat.co.uk/product/native-breed-beef-whole-picanha-1-25-1-5kg/?srsltid=AfmBOoqhjVLdBSsAUrV1nupUmhsZdghEFInCbSocwWhpHNlXpN-tHcLb",
+            "imagenOriginal": "https://gridironmeat.co.uk/wp-content/uploads/2022/02/Native-Breed-Beef-%E2%80%93-Whole-Picanha-%E2%80%93-1.25-1.5kg-Grill.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "nombre": "Punta Trasera (Ensalada mixta y Yuca)",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 18000,
+      "referencia": {
+        "consulta": "Punta Trasera (Ensalada mixta y Yuca) Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Punta%20Trasera%20(Ensalada%20mixta%20y%20Yuca)%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/039-punta-trasera-ensalada-mixta-y-yuca.webp",
+            "ancho": 1184,
+            "alto": 864,
+            "fuente": "https://www.arise-app.com/es/plato/Carne-asada-con-yuca-y-ensalada",
+            "imagenOriginal": "https://www.arise-app.com/images/dishes/es/carne-asada-con-yuca-y-ensalada-co3g6i.webp",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 40,
+      "nombre": "La Canoa",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 6000,
+      "referencia": {
+        "consulta": "Llanero Grill Ciudad Ojeda La Canoa Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": true,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Llanero%20Grill%20Ciudad%20Ojeda%20La%20Canoa%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/040-la-canoa.webp",
+            "ancho": 1200,
+            "alto": 800,
+            "fuente": "https://www.grubhub.com/restaurant/bocas-grill-orlando-7600-doctor-phillips-boulevard-orlando/3363253",
+            "imagenOriginal": "https://media-cdn.grubhub.com/image/upload/d_search%3Abrowse-images%3Adefault.jpg/w_1200%2Cq_auto%2Cfl_lossy%2Cdpr_auto%2Cc_fill%2Cf_auto%2Ch_800%2Cg_center/nsoxk3p9pyp4wmunhpaf",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "nombre": "Parrilla criolla",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1500,
+      "referencia": {
+        "consulta": "Parrilla criolla Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Parrilla%20criolla%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/041-parrilla-criolla.webp",
+            "ancho": 800,
+            "alto": 600,
+            "fuente": "https://www.roraima.mx/",
+            "imagenOriginal": "https://www.roraima.mx/platos/parrillada-venezolana.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "nombre": "Parrilla de Solomo",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1600,
+      "referencia": {
+        "consulta": "Parrilla de Solomo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Parrilla%20de%20Solomo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/042-parrilla-de-solomo.webp",
+            "ancho": 1024,
+            "alto": 1116,
+            "fuente": "https://cartasdigitalesrestaurantes.com/latranquera/sabores-al-carbon.html",
+            "imagenOriginal": "https://cartasdigitalesrestaurantes.com/latranquera/images/solomillo-de-vaca-400gr.png",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "nombre": "Parrilla Picada",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 2000,
+      "referencia": {
+        "consulta": "Parrilla Picada Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Parrilla%20Picada%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/043-parrilla-picada.webp",
+            "ancho": 735,
+            "alto": 863,
+            "fuente": "https://es.pinterest.com/pin/874965033855901137/",
+            "imagenOriginal": "https://i.pinimg.com/736x/c2/47/94/c24794ac19bd7aac93a154135d72a3ff.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "nombre": "Bistek Llanero",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1200,
+      "referencia": {
+        "consulta": "Bistek Llanero Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Bistek%20Llanero%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/044-bistek-llanero.webp",
+            "ancho": 1200,
+            "alto": 650,
+            "fuente": "https://www.colombia.com/gastronomia/recetas-colombianas/ternera-a-la-llanera-r121",
+            "imagenOriginal": "https://cdn.colombia.com/gastronomia/2011/07/28/ternera-a-la-llanera-1668.gif",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "nombre": "Cachapa sola",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 250,
+      "referencia": {
+        "consulta": "Cachapa sola Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Cachapa%20sola%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/045-cachapa-sola.webp",
+            "ancho": 960,
+            "alto": 1280,
+            "fuente": "https://elestimulo.com/bienmesabe/la-receta-del-viernes/2024-03-15/graten-de-cachapa-receta/",
+            "imagenOriginal": "https://media.elestimulo.com/uploads/2023/09/Cachapa-de-budare-2.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 46,
+      "nombre": "Cachapa con queso de mano",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 500,
+      "referencia": {
+        "consulta": "Cachapa con queso de mano Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Cachapa%20con%20queso%20de%20mano%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/046-cachapa-con-queso-de-mano.webp",
+            "ancho": 1800,
+            "alto": 1200,
+            "fuente": "https://www.juanascuisine.com/product/combo-cachapa-cl-sica-5-pcs-/65",
+            "imagenOriginal": "https://130374322.cdn6.editmysite.com/uploads/1/3/0/3/130374322/U45UA3TU2UQC3DM3NNZYOH62.jpeg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "nombre": "Cachapa Doble",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 900,
+      "referencia": {
+        "consulta": "Cachapa Doble Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Cachapa%20Doble%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/047-cachapa-doble.webp",
+            "ancho": 1800,
+            "alto": 1800,
+            "fuente": "https://carta.lacachapera.es/",
+            "imagenOriginal": "https://carta.lacachapera.es/img/productos/cachapas/cachapa-doble-queso.webp",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 48,
+      "nombre": "Cachapa con crema",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 800,
+      "referencia": {
+        "consulta": "Cachapa con crema Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Cachapa%20con%20crema%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/048-cachapa-con-crema.webp",
+            "ancho": 1200,
+            "alto": 630,
+            "fuente": "https://www.goldbelly.com/restaurants/doggis-arepa-bar/cachapas-kit",
+            "imagenOriginal": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/217172/Doggis-Arepa-Bar-Cachapas-4.jpg?fit=crop&h=630&ixlib=rails-3.1.0&w=1200",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 49,
+      "nombre": "Cachapa con chicharron",
+      "grupo": "Carta general",
+      "tipo": "plato",
+      "centavos": 1000,
+      "referencia": {
+        "consulta": "Cachapa con chicharron Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Cachapa%20con%20chicharron%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/049-cachapa-con-chicharron.webp",
+            "ancho": 1080,
+            "alto": 1080,
+            "fuente": "https://pancaserocafe.ps.me/category/cachapas-arepas",
+            "imagenOriginal": "https://img.postershop.me/7490/9ab58625-1f67-4d97-9b29-6d35dd1e98be_image.png",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 50,
+      "nombre": "1# Combo Junior",
+      "grupo": "Combos Broaster",
+      "tipo": "plato",
+      "centavos": 800,
+      "referencia": {
+        "consulta": "Llanero Grill Ciudad Ojeda pollo broaster Combo Junior Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": true,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Llanero%20Grill%20Ciudad%20Ojeda%20pollo%20broaster%20Combo%20Junior%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/050-1-combo-junior.webp",
+            "ancho": 1024,
+            "alto": 1024,
+            "fuente": "https://www.chickenrun.co.ke/",
+            "imagenOriginal": "https://www.chickenrun.co.ke/images/menu/2-piecer.png",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 51,
+      "nombre": "2# Combo Jumbo",
+      "grupo": "Combos Broaster",
+      "tipo": "plato",
+      "centavos": 1500,
+      "referencia": {
+        "consulta": "Llanero Grill Ciudad Ojeda pollo broaster Combo Jumbo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": true,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Llanero%20Grill%20Ciudad%20Ojeda%20pollo%20broaster%20Combo%20Jumbo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/051-2-combo-jumbo.webp",
+            "ancho": 1500,
+            "alto": 1500,
+            "fuente": "https://www.tottus.com.pe/tottus-pe/articulo/117116892/combo-broaster-4-piezas-papas/117116893",
+            "imagenOriginal": "https://media.falabella.com/tottusPE/41099695_2/w%3D1500%2Ch%3D1500%2Cfit%3Dcover",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 52,
+      "nombre": "3# Combo Super",
+      "grupo": "Combos Broaster",
+      "tipo": "plato",
+      "centavos": 1800,
+      "referencia": {
+        "consulta": "Llanero Grill Ciudad Ojeda pollo broaster Combo Super Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": true,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Llanero%20Grill%20Ciudad%20Ojeda%20pollo%20broaster%20Combo%20Super%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/052-3-combo-super.webp",
+            "ancho": 1800,
+            "alto": 1296,
+            "fuente": "https://www.polloscentury.com/pedir/dkkHKrpyZ5o9C6tj4/combo-especial",
+            "imagenOriginal": "https://tofuu.getjusto.com/orioneat-local/resized2/Mrb7Nwm8jRCnbxxkz-2400-x.webp",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 53,
+      "nombre": "4# Combo Extra",
+      "grupo": "Combos Broaster",
+      "tipo": "plato",
+      "centavos": 2200,
+      "referencia": {
+        "consulta": "Llanero Grill Ciudad Ojeda pollo broaster Combo Extra Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": true,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Llanero%20Grill%20Ciudad%20Ojeda%20pollo%20broaster%20Combo%20Extra%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/053-4-combo-extra.webp",
+            "ancho": 1440,
+            "alto": 960,
+            "fuente": "https://hungerstation.com/sa-en/restaurant/dammam/king-fahd-suburb/8065",
+            "imagenOriginal": "https://images.deliveryhero.io/image/hungerstation/menus/product/hsimg-19729?quality=75&webp=true&width=1440",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 54,
+      "nombre": "5# Combo Family",
+      "grupo": "Combos Broaster",
+      "tipo": "plato",
+      "centavos": 2800,
+      "referencia": {
+        "consulta": "Llanero Grill Ciudad Ojeda pollo broaster Combo Family Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": true,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Llanero%20Grill%20Ciudad%20Ojeda%20pollo%20broaster%20Combo%20Family%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/054-5-combo-family.webp",
+            "ancho": 1280,
+            "alto": 750,
+            "fuente": "https://justdiprecipes.com/7-restaurant-chains-known-for-the-best-fried-chicken-buckets/",
+            "imagenOriginal": "https://pub-4b61ce7bbebb483d86f9db7042971d43.r2.dev/2025/10/Bucket-of-chicken.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Referencia de categoría. Confirmar composición."
+          }
+        ]
+      }
+    },
+    {
+      "id": 55,
+      "nombre": "1# Arepa Cabimera",
+      "grupo": "Arepa Cabimera",
+      "tipo": "plato",
+      "centavos": 700,
+      "referencia": {
+        "consulta": "Arepa Cabimera Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Arepa%20Cabimera%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/055-1-arepa-cabimera.webp",
+            "ancho": 1200,
+            "alto": 800,
+            "fuente": "https://www.directoalpaladar.com/recetas-de-sandwiches-y-bocadillos/asi-se-hace-arepa-cabimera-receta-contundente-clasico-cocina-venezolana",
+            "imagenOriginal": "https://i.blogs.es/b35014/arepa-cabimera/1200_900.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 56,
+      "nombre": "2# Arepa de Pollo",
+      "grupo": "Arepa Cabimera",
+      "tipo": "plato",
+      "centavos": 800,
+      "referencia": {
+        "consulta": "Arepa de Pollo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Arepa%20de%20Pollo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/056-2-arepa-de-pollo.webp",
+            "ancho": 1200,
+            "alto": 900,
+            "fuente": "https://www.directoalpaladar.com/cultura-gastronomica/no-solo-reina-pepiada-estos-rellenos-arepas-populares-venezuela-que-te-haran-perder-cabeza",
+            "imagenOriginal": "https://i.blogs.es/3c5bf2/catira2/1366_2000.jpeg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 57,
+      "nombre": "3# Arepa MIxta",
+      "grupo": "Arepa Cabimera",
+      "tipo": "plato",
+      "centavos": 1000,
+      "referencia": {
+        "consulta": "Arepa MIxta Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Arepa%20MIxta%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/057-3-arepa-mixta.webp",
+            "ancho": 678,
+            "alto": 649,
+            "fuente": "https://issasrestaurantbarem.toast.site/order/issas-restaurant-bar-em-207-s-main-st/item-arepa-cabimera-mixta-especial_25801bfc-2518-4298-8565-6dcfe35f062a",
+            "imagenOriginal": "https://d1w7312wesee68.cloudfront.net/tVWoYiCJWSB7E5qKFVWWh3Xk0FABl-HetW0zAfFfpAA/resize%3Afit%3A720%3A720/plain/s3%3A/toasttab/restaurants/restaurant-240045000000000000/menu/items/1/item-1300000000094946761_1741222358.png",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 58,
+      "nombre": "4# Arepa de Lomito",
+      "grupo": "Arepa Cabimera",
+      "tipo": "plato",
+      "centavos": 1200,
+      "referencia": {
+        "consulta": "Arepa de Lomito Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Arepa%20de%20Lomito%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/058-4-arepa-de-lomito.webp",
+            "ancho": 1052,
+            "alto": 1052,
+            "fuente": "https://www.eltororojocarneenvara.com/",
+            "imagenOriginal": "https://static.hungerrush.com/menufy/width%3D400%2Cheight%3D400%2Cfit%3Dcrop%2Cformat%3Dauto/639125676589266780%2B2005927.png",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 59,
+      "nombre": "5# Arepa de Pernil",
+      "grupo": "Arepa Cabimera",
+      "tipo": "plato",
+      "centavos": 1200,
+      "referencia": {
+        "consulta": "Arepa de Pernil Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Arepa%20de%20Pernil%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/059-5-arepa-de-pernil.webp",
+            "ancho": 1200,
+            "alto": 799,
+            "fuente": "https://www.esquinalechon.com/items/arepa-de-pernil-pork-leg-arepa",
+            "imagenOriginal": "https://popmenucloud.com/cdn-cgi/image/width%3D1200%2Cheight%3D1200%2Cfit%3Dscale-down%2Cformat%3Dauto%2Cquality%3D60/czafwhbj/91d1e953-c1cb-43a6-b1a4-b5175295e1ae.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 60,
+      "nombre": "1 Chorizo",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 400,
+      "referencia": {
+        "consulta": "1 Chorizo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=1%20Chorizo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/060-1-chorizo.webp",
+            "ancho": 730,
+            "alto": 487,
+            "fuente": "https://www.ambito.com/lifestyle/dia-mundial-del-chorizo-tradicion-fuego-y-sabor-popular-n6237563",
+            "imagenOriginal": "https://media.ambito.com/p/11d4f765611544eed668edab187827f7/adjuntos/239/imagenes/043/119/0043119970/730x0/smart/hierro-chorizo-cerdo.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 61,
+      "nombre": "3 Chorizo",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 1000,
+      "referencia": {
+        "consulta": "3 Chorizo Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=3%20Chorizo%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/061-3-chorizo.webp",
+            "ancho": 1000,
+            "alto": 667,
+            "fuente": "https://www.villamargarita.com.uy/",
+            "imagenOriginal": "https://www.villamargarita.com.uy/images/productos/modal/chorizo-parrillero.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 62,
+      "nombre": "Servicio de yuca Cocida",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 300,
+      "referencia": {
+        "consulta": "Servicio de yuca Cocida Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Servicio%20de%20yuca%20Cocida%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/062-servicio-de-yuca-cocida.webp",
+            "ancho": 1024,
+            "alto": 1024,
+            "fuente": "https://www.snapcalorie.com/learn/foods/boiled_cassava.html",
+            "imagenOriginal": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/boiled_cassava.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 63,
+      "nombre": "Servicio de arepitas fritas",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 300,
+      "referencia": {
+        "consulta": "Servicio de arepitas fritas Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Servicio%20de%20arepitas%20fritas%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/063-servicio-de-arepitas-fritas.webp",
+            "ancho": 1000,
+            "alto": 750,
+            "fuente": "https://www.ourfamilylifestyle.net/el-viaje-culinario-a-trav%C3%A9s-del-origen-y-evoluci%C3%B3n-de-las-arepas",
+            "imagenOriginal": "https://static.wixstatic.com/media/be28f4_414a7572bf724b8db6b3b5cb73fba9cb~mv2.jpg/v1/fill/w_1000%2Ch_750%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/be28f4_414a7572bf724b8db6b3b5cb73fba9cb~mv2.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 64,
+      "nombre": "Servicio de nata",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 250,
+      "referencia": {
+        "consulta": "Servicio de nata Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Servicio%20de%20nata%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/064-servicio-de-nata.webp",
+            "ancho": 1200,
+            "alto": 630,
+            "fuente": "https://www.cardamomo.news/blog/Cual-es-la-crema-de-leche-en-Mexico-17-marcas-que-puedes-encontrar-en-el-super-20210420-0003.html",
+            "imagenOriginal": "https://www.cardamomo.news/img/2021/04/20/marcas_de_crema_de_leche_crop1618937128020.jpeg?__scale=w%3A1200%2Ch%3A630%2Ct%3A2",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 65,
+      "nombre": "Servicio de queso",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 300,
+      "referencia": {
+        "consulta": "Servicio de queso Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Servicio%20de%20queso%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/065-servicio-de-queso.webp",
+            "ancho": 1000,
+            "alto": 667,
+            "fuente": "https://cheesemaking.com/blogs/learn/queso-blanco-cheese-making-recipe",
+            "imagenOriginal": "https://cheesemaking.com/cdn/shop/articles/queso-blanco-cheese-making-recipe-485287_1b14c43b-09d3-4cdb-89ae-3debdf1ce306.jpg?v=1763563507&width=1400",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 66,
+      "nombre": "Servicio de queso a la plancha",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 400,
+      "referencia": {
+        "consulta": "Servicio de queso a la plancha Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Servicio%20de%20queso%20a%20la%20plancha%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/066-servicio-de-queso-a-la-plancha.webp",
+            "ancho": 836,
+            "alto": 772,
+            "fuente": "https://www.elheraldo.hn/cocina/filete-catracho-parrilla-verano-camarones-asados-MA6828385",
+            "imagenOriginal": "https://www.elheraldo.hn/binrepository/836x772/0c0/0d0/none/45933/DDDV/queso-asado_1184887_20220325114005.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 67,
+      "nombre": "Servicio de papas fritas",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 500,
+      "referencia": {
+        "consulta": "Servicio de papas fritas Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Servicio%20de%20papas%20fritas%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/067-servicio-de-papas-fritas.webp",
+            "ancho": 550,
+            "alto": 977,
+            "fuente": "https://www.ubereats.com/mx/store/las-inolvidables-alas/ESMuyaxuSOCyLH36GVc7QQ",
+            "imagenOriginal": "https://tb-static.uber.com/prod/image-proc/processed_images/89421653961796575d44fea9e34dbce5/70aa2a4db7f990373ca9c376323e3dea.jpeg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 68,
+      "nombre": "Servicio de tostones",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 500,
+      "referencia": {
+        "consulta": "Servicio de tostones Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Servicio%20de%20tostones%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/068-servicio-de-tostones.webp",
+            "ancho": 1200,
+            "alto": 630,
+            "fuente": "https://cookpad.com/ve/recetas/14678259",
+            "imagenOriginal": "https://img-global.cpcdn.com/recipes/f748d2a433f630b5/1200x630cq80/photo.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 69,
+      "nombre": "Servicio de patacón llanero con queso y salsa",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 1000,
+      "referencia": {
+        "consulta": "Servicio de patacón llanero con queso y salsa Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Servicio%20de%20patac%C3%B3n%20llanero%20con%20queso%20y%20salsa%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/069-servicio-de-patacon-llanero-con-queso-y-salsa.webp",
+            "ancho": 930,
+            "alto": 620,
+            "fuente": "https://viajedelocos.com/etiquetas/patacon/",
+            "imagenOriginal": "https://i0.wp.com/viajedelocos.com/wp-content/uploads/2024/07/8.jpg?resize=930%2C620&ssl=1",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 70,
+      "nombre": "Servicio de queso de mano",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 500,
+      "referencia": {
+        "consulta": "Servicio de queso de mano Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Servicio%20de%20queso%20de%20mano%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/070-servicio-de-queso-de-mano.webp",
+            "ancho": 1000,
+            "alto": 670,
+            "fuente": "https://lamargaritaonline.com/products/queso-de-mano",
+            "imagenOriginal": "https://lamargaritaonline.com/cdn/shop/files/QuesodeMano.jpg?v=1753744730",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 71,
+      "nombre": "Salsa Tártara y pico é gallo extra",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 150,
+      "referencia": {
+        "consulta": "Salsa Tártara y pico é gallo extra Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Salsa%20T%C3%A1rtara%20y%20pico%20%C3%A9%20gallo%20extra%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/071-salsa-tartara-y-pico-e-gallo-extra.webp",
+            "ancho": 960,
+            "alto": 960,
+            "fuente": "https://www.essen-und-trinken.de/rezepte/56184-rzpt-zitronen-aioli",
+            "imagenOriginal": "https://image.essen-und-trinken.de/11916084/t/xA/v8/w960/r1/-/zitronen-aioli-99fca82f92b86851e5d6d92193a811a7-et2012060212-jpg--5657-.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 72,
+      "nombre": "Servicio de tajada con queso",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 1000,
+      "referencia": {
+        "consulta": "Servicio de tajada con queso Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Servicio%20de%20tajada%20con%20queso%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/072-servicio-de-tajada-con-queso.webp",
+            "ancho": 1448,
+            "alto": 1086,
+            "fuente": "https://aguacatelatinfood.at/speisekarte",
+            "imagenOriginal": "https://aguacatelatinfood.at/photos/tajadas-1448w.webp",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 73,
+      "nombre": "Servicio de Buñuelos",
+      "grupo": "Adicionales",
+      "tipo": "extra",
+      "centavos": 500,
+      "referencia": {
+        "consulta": "Servicio de Buñuelos Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Servicio%20de%20Bu%C3%B1uelos%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/073-servicio-de-bunuelos.webp",
+            "ancho": 1600,
+            "alto": 1007,
+            "fuente": "https://1000-recetas.blogspot.com/2018/04/bunuelos-de-yuca-irresistibles.html",
+            "imagenOriginal": "https://1.bp.blogspot.com/-VpzSi4AdMRA/WtUy2qovMrI/AAAAAAAAP8s/phjSTj-ojYstypXVDnN99b9AGEHZSrIVQCLcBGAs/s1600/bunuelos.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 74,
+      "nombre": "Agua mineral 350 ml",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 200,
+      "referencia": {
+        "consulta": "Agua mineral 350 ml Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Agua%20mineral%20350%20ml%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/074-agua-mineral-350-ml.webp",
+            "ancho": 1379,
+            "alto": 1800,
+            "fuente": "https://www.aush2o.com.au/",
+            "imagenOriginal": "https://www.aush2o.com.au/inc/images/Products-Transparent-bg-350ML.png",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Envase y marca ilustrativos."
+          }
+        ]
+      }
+    },
+    {
+      "id": 75,
+      "nombre": "Refresco 230 Ml",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 200,
+      "referencia": {
+        "consulta": "Refresco 230 Ml Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Refresco%20230%20Ml%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/075-refresco-230-ml.webp",
+            "ancho": 1000,
+            "alto": 1000,
+            "fuente": "https://www.coca-colaentuhogar.com/refresco-retornable-coca-cola-original-235-ml",
+            "imagenOriginal": "https://resources.coca-colaentuhogar.com/media/catalog/product/k/o/komx_mx_cco_235ml_vidrio_retornable_sudado_front_0722.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Envase y marca ilustrativos."
+          }
+        ]
+      }
+    },
+    {
+      "id": 76,
+      "nombre": "Vaso de papelón",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 200,
+      "referencia": {
+        "consulta": "Vaso de papelón Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Vaso%20de%20papel%C3%B3n%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/076-vaso-de-papelon.webp",
+            "ancho": 1200,
+            "alto": 1800,
+            "fuente": "https://cocinademuertelenta.blogspot.com/2021/08/papelon-con-limon.html",
+            "imagenOriginal": "https://1.bp.blogspot.com/-bzfIBlVyJrY/YSYnxkkVzfI/AAAAAAAAAi8/CvigZTfWqGYjZbFVbwf2pzb8TjXaw1qkQCPcBGAsYHg/s4971/1629890475953.jpeg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 77,
+      "nombre": "Jugos Naturales vaso",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 250,
+      "referencia": {
+        "consulta": "Jugos Naturales vaso Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Jugos%20Naturales%20vaso%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/077-jugos-naturales-vaso.webp",
+            "ancho": 1360,
+            "alto": 768,
+            "fuente": "https://www.prensalibre.com/vida/salud-y-familia/cinco-jugos-naturales-que-fortalecen-el-sistema-inmunologico-y-ayudan-a-prevenir-enfermedades/",
+            "imagenOriginal": "https://www.prensalibre.com/wp-content/uploads/2025/05/Jugos-naturales-01.jpg?crop=1&h=768&quality=52&w=1360",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 78,
+      "nombre": "Vaso de nestea",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 300,
+      "referencia": {
+        "consulta": "Vaso de nestea Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Vaso%20de%20nestea%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/078-vaso-de-nestea.webp",
+            "ancho": 1254,
+            "alto": 836,
+            "fuente": "https://www.uncomo.com/comida/receta/como-preparar-te-helado-15385.html",
+            "imagenOriginal": "https://cdn0.uncomo.com/es/posts/5/8/3/como_preparar_te_helado_15385_orig.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 79,
+      "nombre": "Malta de botella",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 200,
+      "referencia": {
+        "consulta": "Malta de botella Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Malta%20de%20botella%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/079-malta-de-botella.webp",
+            "ancho": 1350,
+            "alto": 1800,
+            "fuente": "https://www.confectionerywarehouse.com.au/products/malta-polar-bottle-355ml",
+            "imagenOriginal": "https://www.confectionerywarehouse.com.au/cdn/shop/files/Maltin.jpg?v=1731375058",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Envase y marca ilustrativos."
+          }
+        ]
+      }
+    },
+    {
+      "id": 80,
+      "nombre": "Malta de litro y medio",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 350,
+      "referencia": {
+        "consulta": "Malta de litro y medio Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Malta%20de%20litro%20y%20medio%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/080-malta-de-litro-y-medio.webp",
+            "ancho": 1000,
+            "alto": 1000,
+            "fuente": "https://www.rappi.com.co/p/gaseosa-pony-malta-15-litro-3986196",
+            "imagenOriginal": "https://images.rappi.com/products/1698870561547_17442a78-801f-406a-a5a9-8522dd1c4e21_19.png",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Envase y marca ilustrativos."
+          }
+        ]
+      }
+    },
+    {
+      "id": 81,
+      "nombre": "Refresco Retornable",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 250,
+      "referencia": {
+        "consulta": "Refresco Retornable Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Refresco%20Retornable%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/081-refresco-retornable.webp",
+            "ancho": 1000,
+            "alto": 1000,
+            "fuente": "https://www.coca-colaentuhogar.com/refresco-retornable-coca-cola-original-500-ml-liquido-y-envase",
+            "imagenOriginal": "https://resources.coca-colaentuhogar.com/media/catalog/product/c/o/coccol-orig-ret-vid-500ml-li-4pz.png",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Envase y marca ilustrativos."
+          }
+        ]
+      }
+    },
+    {
+      "id": 82,
+      "nombre": "Refresco de Litro",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 200,
+      "referencia": {
+        "consulta": "Refresco de Litro Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Refresco%20de%20Litro%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/082-refresco-de-litro.webp",
+            "ancho": 920,
+            "alto": 975,
+            "fuente": "https://www.pngwing.com/en/free-png-cmver",
+            "imagenOriginal": "https://w7.pngwing.com/pngs/1006/310/png-transparent-coca-cola-cherry-diet-coke-fizzy-drinks-coca-cola-cola-beverage-can-pakistan.png",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Envase y marca ilustrativos."
+          }
+        ]
+      }
+    },
+    {
+      "id": 83,
+      "nombre": "Refresco Litro y medio",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 300,
+      "referencia": {
+        "consulta": "Refresco Litro y medio Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Refresco%20Litro%20y%20medio%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/083-refresco-litro-y-medio.webp",
+            "ancho": 800,
+            "alto": 800,
+            "fuente": "https://glovoapp.com/es/pt/santa-cruz-de-la-palma/kiosco-kiguame-santa-cruz-de-la-palma/",
+            "imagenOriginal": "https://i.postimg.cc/GhHkPBt7/Coca-Cola-Sabor-Original-botella-1-5-L-BLANCO-GLOVO-REST.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Envase y marca ilustrativos."
+          }
+        ]
+      }
+    },
+    {
+      "id": 84,
+      "nombre": "Refresco de 2 litros",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 400,
+      "referencia": {
+        "consulta": "Refresco de 2 litros Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Refresco%20de%202%20litros%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/084-refresco-de-2-litros.webp",
+            "ancho": 1060,
+            "alto": 1060,
+            "fuente": "https://uppervillagemarket.com/products/soda-pop-2l-bottles",
+            "imagenOriginal": "https://uppervillagemarket.com/cdn/shop/products/6000200246069_530x%402x.jpg?v=1627340681",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Envase y marca ilustrativos."
+          }
+        ]
+      }
+    },
+    {
+      "id": 85,
+      "nombre": "Media jarra de papelón",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 400,
+      "referencia": {
+        "consulta": "Media jarra de papelón Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Media%20jarra%20de%20papel%C3%B3n%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/085-media-jarra-de-papelon.webp",
+            "ancho": 683,
+            "alto": 1024,
+            "fuente": "https://natakallam.com/blog/summer-drinks-from-around-the-world/",
+            "imagenOriginal": "https://natakallam.com/app/uploads/2024/08/papelon-con-limon-by-enrilemoine-1-683x1024.jpg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 86,
+      "nombre": "Jarra de papelón",
+      "grupo": "Bebidas",
+      "tipo": "bebida",
+      "centavos": 500,
+      "referencia": {
+        "consulta": "Jarra de papelón Venezuela fotografía gastronómica",
+        "confirmarAntesDeElegir": false,
+        "urlBusqueda": "https://www.google.com/search?tbm=isch&tbs=isz:l&q=Jarra%20de%20papel%C3%B3n%20Venezuela%20fotograf%C3%ADa%20gastron%C3%B3mica",
+        "fotos": [
+          {
+            "archivo": "imagenes/086-jarra-de-papelon.webp",
+            "ancho": 1200,
+            "alto": 868,
+            "fuente": "https://hotmart.com/es/marketplace/productos/agua-panela/I87811870S",
+            "imagenOriginal": "https://hotmart.s3.amazonaws.com/product_pictures/8e4bb7bb-916f-4d2a-9d0f-0d5535f0efff/LimonadadePanelaColombianSugarcaneLimeade2.jpeg",
+            "estado": "referencia externa sin licencia verificada",
+            "nota": "Presentación orientativa."
+          }
+        ]
+      }
+    }
+  ]
+}

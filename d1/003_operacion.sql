@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS operacion (
+  id INTEGER PRIMARY KEY CHECK (id = 1),
+  datos TEXT NOT NULL,
+  revision INTEGER NOT NULL,
+  updated_at INTEGER NOT NULL
+);

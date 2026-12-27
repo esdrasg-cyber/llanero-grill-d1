@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" width="100%" height="100%">
+  <defs>
+    <linearGradient id="fireGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#C8232C"/>
+      <stop offset="55%" stop-color="#E89B25"/>
+      <stop offset="100%" stop-color="#FAF8F5"/>
+    </linearGradient>
+    <linearGradient id="emberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C8232C"/>
+      <stop offset="100%" stop-color="#8B1017"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E1E22"/>
+      <stop offset="100%" stop-color="#141414"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Emblema / Escudo Izquierdo -->
+  <g transform="translate(15, 10)">
+    <!-- Marco exterior -->
+    <rect x="0" y="0" width="120" height="120" rx="26" fill="url(#shieldGrad)" stroke="#E89B25" stroke-width="2.5" stroke-opacity="0.6"/>
+    <rect x="6" y="6" width="108" height="108" rx="20" fill="none" stroke="#C8232C" stroke-width="1.5" stroke-opacity="0.4"/>
+
+    <!-- Cuernos del Toro Llanero -->
+    <path d="M 22 45 C 18 20, 42 12, 50 28 C 45 34, 38 42, 38 52 Z" fill="#E89B25"/>
+    <path d="M 98 45 C 102 20, 78 12, 70 28 C 75 34, 82 42, 82 52 Z" fill="#E89B25"/>
+
+    <!-- Llamas de Fuego Centrales -->
+    <path d="M 60 20 C 68 32, 76 46, 76 60 C 76 74, 66 84, 60 84 C 54 84, 44 74, 44 60 C 44 50, 52 38, 60 20 Z" fill="url(#fireGrad)" filter="url(#glow)"/>
+    <path d="M 60 42 C 64 50, 68 58, 68 66 C 68 73, 63 77, 60 77 C 57 77, 52 73, 52 66 C 52 59, 56 50, 60 42 Z" fill="#FAF8F5"/>
+
+    <!-- Rejilla de Parrilla / Fierro Llanero -->
+    <g stroke="#FAF8F5" stroke-width="3" stroke-linecap="round">
+      <line x1="28" y1="88" x2="92" y2="88" stroke="#E89B25" stroke-width="4"/>
+      <line x1="34" y1="96" x2="86" y2="96"/>
+      <line x1="42" y1="104" x2="78" y2="104" stroke="#C8232C"/>
+      <line x1="40" y1="86" x2="40" y2="104"/>
+      <line x1="50" y1="86" x2="50" y2="104"/>
+      <line x1="60" y1="86" x2="60" y2="104"/>
+      <line x1="70" y1="86" x2="70" y2="104"/>
+      <line x1="80" y1="86" x2="80" y2="104"/>
+    </g>
+
+    <!-- Puntos de Brasas Rojas -->
+    <circle cx="32" cy="72" r="2.5" fill="#C8232C" />
+    <circle cx="88" cy="72" r="2.5" fill="#C8232C" />
+    <circle cx="60" cy="18" r="2" fill="#E89B25" />
+  </g>
+
+  <!-- Tipografía Oficial Llanero Grill -->
+  <g transform="translate(155, 20)">
+    <!-- Subtítulo Superior -->
+    <text x="0" y="24" textLength="328" lengthAdjust="spacingAndGlyphs" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="800" font-size="12" fill="#E89B25" letter-spacing="4.5">
+      EST. CIUDAD OJEDA • VENEZUELA
+    </text>
+
+    <!-- Nombre Principal -->
+    <text x="0" y="68" textLength="328" lengthAdjust="spacingAndGlyphs" font-family="'Montserrat', 'Impact', sans-serif" font-weight="900" font-size="46" fill="#FAF8F5" letter-spacing="1.5">
+      LLANERO <tspan fill="#C8232C">GRILL</tspan>
+    </text>
+
+    <!-- Línea decorativa con fuego -->
+    <rect x="0" y="78" width="120" height="3.5" rx="1.75" fill="#C8232C"/>
+    <rect x="126" y="78" width="80" height="3.5" rx="1.75" fill="#E89B25"/>
+    <circle cx="218" cy="79.75" r="3" fill="#FAF8F5"/>
+    <rect x="228" y="78" width="100" height="3.5" rx="1.75" fill="#C8232C"/>
+
+    <!-- Especialidades -->
+    <text x="0" y="100" textLength="328" lengthAdjust="spacingAndGlyphs" font-family="'Barlow', 'Segoe UI', sans-serif" font-weight="700" font-size="12.5" fill="#E89B25" letter-spacing="3">
+      PARRILLA A LA BRASA <tspan fill="#FAF8F5">•</tspan> PIZZAS <tspan fill="#FAF8F5">•</tspan> BURGERS
+    </text>
+  </g>
+</svg>
